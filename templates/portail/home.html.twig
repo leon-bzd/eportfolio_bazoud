@@ -3,26 +3,50 @@
 {% block title %}Accueil{% endblock %}
 
 {% block body %}
-    <h1 class="display-3 text-decoration-underline mb-5">Léon BAZOUD</h1>
-    <p>
-        Bonjour et bienvenue sur mon portfolio.
-        Je m'appelle Léon BAZOUD, j'ai 18 ans et je suis originaire du Beaujolais.
-    </p>
+    <div class="row g-4">
+        {# Le titre reste en premier quelle que soit la taille de l'écran. #}
+        <div class="col-lg-8 order-1">
+            {# mb-5 ajoute une marge en bas. #}
+            <h1 class="display-3 text-decoration-underline mb-5">Léon BAZOUD</h1>
+        </div>
 
-    <p>
-        Étant passionné par l’informatique et les jeux-vidéo depuis de nombreuses années, je me suis naturellement dirigé vers un bac avec les spécialités Mathématiques et NSI au lycée.
-        Après avoir obtenu le bac avec mention bien en 2026, j’ai intégré l’IUT de Roanne pour préparer un BUT R&T (réseaux et télécommunications).
-    </p>
+        {# La photo suit le titre sur petit écran et passe à droite sur grand écran. #}
+        <aside class="col-8 col-sm-6 col-lg-4 mx-auto order-2 order-lg-3">
+            <div class="card">
+                <div class="ratio ratio-1x1 bg-body-secondary">
+                    <div class="d-flex align-items-center justify-content-center text-body-secondary">
+                        Photo à ajouter
+                    </div>
+                </div>
+                <div class="card-body">
+                    <a class="btn btn-primary" href="/more">En savoir plus sur moi</a>
+                </div>
+            </div>
+        </aside>
 
-    <p>
-        Étudiant en première année, je suis heureux de d'apprendre de nouvelles notions et de pouvoir les mettre en pratique en manipulant du matériel dans des situations proches des conditions réelles.
-    </p>
+        {# Le texte suit la photo sur petit écran et la précède sur grand écran. #}
+        <div class="col-lg-8 order-3 order-lg-2">
+            <p>
+                Bonjour et bienvenue sur mon portfolio.
+                Je m'appelle Léon BAZOUD, j'ai 18 ans et je suis originaire du Beaujolais.
+            </p>
 
-    <p>Je serai très heureux de pouvoir vous aider dans vos futurs projets.</p>
+            <p>
+                Étant passionné par l’informatique et les jeux-vidéo depuis de nombreuses années, je me suis naturellement dirigé vers un bac avec les spécialités Mathématiques et NSI au lycée.
+                Après avoir obtenu le bac avec mention bien en 2026, j’ai intégré l’IUT de Roanne pour préparer un BUT R&T (réseaux et télécommunications).
+            </p>
 
-    <p>
-        Si vous souhaitez <a href="/more">en savoir plus sur moi</a>, <a href="/portfolio">mes compétences</a>, ou tout simplement savoir comment me contacter, n'hésitez pas à explorer ce site et à me faire des retours.
-    </p>
+            <p>
+                Étudiant en première année, je suis heureux de d'apprendre de nouvelles notions et de pouvoir les mettre en pratique en manipulant du matériel dans des situations proches des conditions réelles.
+            </p>
 
-    <p>Bonne lecture et à bientôt.</p>
+            <p>Je serai très heureux de pouvoir vous aider dans vos futurs projets.</p>
+
+            <p>
+                Si vous souhaitez en savoir plus sur moi, mes compétences, ou tout simplement savoir comment me contacter, n'hésitez pas à explorer ce site et à me faire des retours.
+            </p>
+
+            <p>Bonne lecture et à bientôt.</p>
+        </div>
+    </div>
 {% endblock %}

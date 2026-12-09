@@ -1,3 +1,51 @@
+/* Déclare la police Nunito locale et ses différentes graisses. */
+@font-face {
+    font-family: "Nunito";
+    src: url("/fonts/Nunito-VariableFont_wght.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 200 1000;
+    font-display: swap;
+}
+
+/* Définit la police et l'image de fond globale des pages. */
 body {
-    background-color: skyblue;
+    font-family: "Nunito", sans-serif;
+    background-image:
+        linear-gradient(rgba(33, 37, 41, 0.65), rgba(33, 37, 41, 0.65)),
+        url("/images/background.avif");
+    background-size: cover;
+    background-position: center top;
+    background-attachment: scroll;
+}
+
+/* Donne au pied de page un fond gris foncé légèrement transparent. */
+.site-footer {
+    background-color: rgba(52, 58, 64, 0.85);
+}
+
+/* Conserve la couleur principale de la navbar avec une légère transparence. */
+.site-navbar {
+    background-color: rgba(var(--bs-primary-rgb), 0.85);
+}
+
+/* Harmonise la taille et l'alignement des icônes du CV. */
+.cv-icon {
+    width: 1rem;
+    height: 1rem;
+    margin-right: 0.35rem;
+    vertical-align: -0.15em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.cv-icon-cross {
+    stroke-width: 3;
+}
+
+/* Donne aux cartes du CV un fond bleu légèrement transparent. */
+.cv-card {
+    background-color: rgba(var(--bs-primary-rgb), 0.85);
 }
