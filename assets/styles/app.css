@@ -49,3 +49,64 @@ body {
 .cv-card {
     background-color: rgba(var(--bs-primary-rgb), 0.85);
 }
+
+/* Met en évidence le téléchargement avec un accent doré et un contraste marqué. */
+.cv-download-button {
+    margin-right: 1.25rem;
+    background-color: #ffd166;
+    border-color: #ffd166;
+    color: #212529;
+    font-weight: 700;
+}
+
+.cv-download-button:hover,
+.cv-download-button:focus-visible {
+    background-color: #f5bb3f;
+    border-color: #f5bb3f;
+    color: #212529;
+}
+
+.cv-download-button:focus-visible {
+    box-shadow: 0 0 0 0.25rem rgba(255, 209, 102, 0.4);
+}
+
+/* Structure les sections de la page À propos comme des panneaux alternés. */
+.more-section {
+    overflow: hidden;
+    color: #fff;
+    background-color: rgba(33, 37, 41, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 1rem;
+}
+
+/* Réserve des cadres adaptatifs à remplacer par les photos définitives. */
+.more-photo-placeholder {
+    display: flex;
+    min-height: 18rem;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border: 2px dashed rgba(255, 255, 255, 0.45);
+    border-radius: 0.75rem;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.more-photo-portrait {
+    background: linear-gradient(145deg, rgba(13, 110, 253, 0.38), rgba(13, 110, 253, 0.08));
+}
+
+/* Donne au deuxième emplacement une nuance chaude pour varier le visuel. */
+.more-photo-hobby {
+    background: linear-gradient(145deg, rgba(255, 209, 102, 0.32), rgba(255, 209, 102, 0.06));
+}
+
+/* Réduit la hauteur des cadres photo sur les petits écrans. */
+@media (max-width: 575.98px) {
+    .more-photo-placeholder {
+        min-height: 14rem;
+    }
+}

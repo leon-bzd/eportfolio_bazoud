@@ -1,0 +1,29 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Télécharger mon CV{% endblock %}
+
+{% block body %}
+    <h1>Télécharger mon CV</h1>
+    <p>Renseignez vos coordonnées pour télécharger le CV. Elles ne sont pas enregistrées.</p>
+
+    {# Le formulaire Symfony affiche les erreurs si un champ est vide ou invalide. #}
+    {# Chaque libellé est placé au-dessus de sa zone de saisie. #}
+    {{ form_start(form) }}
+        <div class="mb-3">
+            {{ form_label(form.lastName, null, {'label_attr': {'class': 'form-label'}}) }}
+            {{ form_widget(form.lastName) }}
+            {{ form_errors(form.lastName) }}
+        </div>
+        <div class="mb-3">
+            {{ form_label(form.firstName, null, {'label_attr': {'class': 'form-label'}}) }}
+            {{ form_widget(form.firstName) }}
+            {{ form_errors(form.firstName) }}
+        </div>
+        <div class="mb-3">
+            {{ form_label(form.email, null, {'label_attr': {'class': 'form-label'}}) }}
+            {{ form_widget(form.email) }}
+            {{ form_errors(form.email) }}
+        </div>
+        <button class="btn btn-primary mt-3" type="submit">Télécharger le CV</button>
+    {{ form_end(form) }}
+{% endblock %}

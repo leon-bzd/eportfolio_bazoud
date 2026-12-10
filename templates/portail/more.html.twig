@@ -1,6 +1,50 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}More{% endblock %}
+{% block title %}À propos de moi{% endblock %}
 
 {% block body %}
+    {# Le contenu est déjà dans le <main class="container"> fourni par base.html.twig. #}
+    {# En-tête de la page : remplace le texte d'introduction par ta présentation. #}
+    <header class="more-intro mb-5">
+        <h1 class="display-4 fw-bold mb-3">À propos de moi</h1>
+        <p class="lead text-white-50 mb-0">
+            Quelques mots pour me présenter et partager ce qui me passionne.
+        </p>
+    </header>
+
+    {# Première section consacrée au basketball, avec photo à gauche sur grand écran. #}
+    <section class="card more-section mb-4">
+        <div class="row g-0 align-items-stretch">
+            <div class="col-lg-5 p-3 p-lg-4">
+                {# Remplace cet emplacement par une balise img quand ta photo sera prête. #}
+                <div class="more-photo-placeholder more-photo-portrait" role="img" aria-label="Emplacement pour une photo de présentation">
+                    <span>Photo de présentation</span>
+                </div>
+            </div>
+            <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                <h2 class="h3 mb-3">Le basketball</h2>
+                <p class="mb-0">
+                    Présente ce que le basketball représente pour toi : ce que tu apprécies, ton expérience et les moments que tu as envie de raconter.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    {# Deuxième section consacrée aux jeux vidéo; l'ordre des colonnes s'inverse sur grand écran. #}
+    <section class="card more-section mb-4">
+        <div class="row g-0 align-items-stretch">
+            <div class="col-lg-5 p-3 p-lg-4 order-lg-2">
+                {# Remplace cet emplacement par une balise img quand ta photo sera prête. #}
+                <div class="more-photo-placeholder more-photo-hobby" role="img" aria-label="Emplacement pour une photo illustrant tes passions">
+                    <span>Photo de tes passions</span>
+                </div>
+            </div>
+            <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center order-lg-1">
+                <h2 class="h3 mb-3">Les jeux vidéo</h2>
+                <p class="mb-0">
+                    Parle des jeux ou des genres que tu apprécies, de ce qui t’attire dans cet univers et des expériences marquantes que tu aimerais partager.
+                </p>
+            </div>
+        </div>
+    </section>
 {% endblock %}
