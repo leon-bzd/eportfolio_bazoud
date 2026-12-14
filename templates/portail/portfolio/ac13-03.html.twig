@@ -1,0 +1,93 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AC13.03 — Portfolio{% endblock %}
+
+{% block body %}
+    <nav aria-label="Fil d’Ariane" class="mb-4">
+        <a href="/portfolio" class="link-info text-decoration-none">← Retour au portfolio</a>
+    </nav>
+
+    <header class="mb-5">
+        <p class="text-uppercase text-info fw-bold mb-2">Créer des outils et des applications informatiques pour les R&amp;T</p>
+        <h1 class="display-5 fw-bold mb-2">AC13.03</h1>
+        <p class="lead text-white-50 mb-3">Traduire un algorithme, dans un langage et pour un environnement donné</p>
+        <p class="text-white-50 mb-0"><strong>Niveau :</strong> S'intégrer dans un service informatique</p>
+    </header>
+
+    <section class="portfolio-panel portfolio-ac-panel mb-5" aria-labelledby="ac-preuve">
+        <h2 class="h3 mb-2" id="ac-preuve">Preuve</h2>
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Ressource / SAE associée</h3>
+                    <div class="portfolio-fill-area">r107</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Type de preuve</h3>
+                    <div class="portfolio-fill-area">capture d'écran</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Titre / référence du document</h3>
+                    <div class="portfolio-fill-area">Projet de programation</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Date de réalisation</h3>
+                    <div class="portfolio-fill-area">01/11/2026</div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-field mb-3">
+            <h3 class="h6">Contexte de réalisation</h3>
+            <div class="portfolio-fill-area">Lors de la ressource R1.07, il nous est demandé d'effectuer un projet en autonomie sur plusieurs séances.</div>
+        </div>
+        <div class="portfolio-field mb-3">
+            <h3 class="h6">Description de la preuve</h3>
+            <div class="portfolio-fill-area">Ce projet necessitait de trier des tableaux afin de comparer les algorythmes de tri selection, tri bulles et tri peigne, ce qui m'a amené traduire un algorythme en un programme executable en C. La preuve</div>
+        </div>
+        <div class="portfolio-proof-area mb-3">
+            <h3 class="h5">Document de preuve</h3>
+            <div class="portfolio-proof-gallery">
+                <figure class="portfolio-proof-figure">
+                    <img class="portfolio-proof-image" src="{{ asset("preuves/ac13-03/Capture d'écran 2026-12-01 225734.png") }}" alt="Extrait de code C implémentant un algorithme de tri à bulles" loading="lazy">
+                    <figcaption>Implémentation en C du tri à bulles.</figcaption>
+                </figure>
+                <figure class="portfolio-proof-figure">
+                    <img class="portfolio-proof-image" src="{{ asset("preuves/ac13-03/Capture d'écran 2026-12-01 225844.png") }}" alt="Description en pseudo-code des étapes de l'algorithme de tri à bulles" loading="lazy">
+                    <figcaption>Algorithme de tri à bulles en pseudo-code.</figcaption>
+                </figure>
+                <figure class="portfolio-proof-figure">
+                    <img class="portfolio-proof-image" src="{{ asset("preuves/ac13-03/Capture d'écran 2026-12-01 230229.png") }}" alt="Résultat d'exécution en console montrant un tableau avant et après le tri à bulles ainsi que le temps d'exécution" loading="lazy">
+                    <figcaption>Résultat d’exécution et temps mesuré.</figcaption>
+                </figure>
+            </div>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Auto-évaluation (1 = débutant, 4 = autonome)</h3>
+                    <div class="portfolio-fill-area">4 / 4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section aria-labelledby="ac-analyse">
+        <h2 class="h3 mb-3" id="ac-analyse">Analyse réflexive</h2>
+        <div class="portfolio-panel portfolio-ac-panel">
+            <div class="portfolio-fill-area portfolio-analysis-area">
+                <p class="mb-3">Lors d'un projet de programation, j'ai du trier des tableaux afin de comparer les algorythmes de tri selection, tri bulles et tri peigne, ce qui m'a amené traduire un algorythme en un programme executable en C.</p>
+                <p class="mb-3">J'ai aprécié accomplir cet apprentissage car j'ai travaillé en autonomie, ce qui m'a permis de travailler à mon rythme sur un sujet que j'aprécie: la programation.</p>
+                <p class="mb-3">Je n'ai rencontré que très peu de problèmes que j'ai pu surmonter assez aisément, malgré le fait que je débute en C.</p>
+                <p class="mb-3">Grâce aux enseignements suivis au lycée, je possède une bonne logique de programmation qui me permet de rapidement associer un algorythme à une structure, puis à des commandes, particulierement en python, ce qui me permet d'atteindre le niveau attendu.</p>
+                <p class="mb-3">Cet apprentissage critique m'a permis de faire des rappels  des enseignements vus au lycée et de découvrir et commencer à maitriser le langage C.</p>
+                <p class="mb-0">Pour cet AC,  mon axe de progression est l'amélioration de la maîtrise du langage C, mais les attendus de cet AC étant atteints je vais me concentrer dans l'amélioration d'autres AC que je ne maîtrise pas encore</p>
+            </div>
+        </div>
+    </section>
+{% endblock %}

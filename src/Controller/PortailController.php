@@ -83,6 +83,30 @@ final class PortailController extends AbstractController
         return $this->render('portail/portfolio.html.twig');
     }
 
+    #[Route('/portfolio/ac11-03', name: 'app_portfolio_ac11_03')]
+    public function portfolioAc11_03(): Response
+    {
+        return $this->render('portail/portfolio/ac11-03.html.twig');
+    }
+
+    #[Route('/portfolio/ac12-05', name: 'app_portfolio_ac12_05')]
+    public function portfolioAc12_05(): Response
+    {
+        return $this->render('portail/portfolio/ac12-05.html.twig');
+    }
+
+    #[Route('/portfolio/ac13-03', name: 'app_portfolio_ac13_03')]
+    public function portfolioAc13_03(): Response
+    {
+        return $this->render('portail/portfolio/ac13-03.html.twig');
+    }
+
+    #[Route('/contact', name: 'app_contact')]
+    public function contact(): Response
+    {
+        return $this->render('portail/contact.html.twig');
+    }
+
     #[Route('/more', name: 'app_more')]
     public function more(): Response
     {

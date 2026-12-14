@@ -3,46 +3,57 @@
 {% block title %}À propos de moi{% endblock %}
 
 {% block body %}
-    {# Le contenu est déjà dans le <main class="container"> fourni par base.html.twig. #}
-    {# En-tête de la page : remplace le texte d'introduction par ta présentation. #}
     <header class="more-intro mb-5">
         <h1 class="display-4 fw-bold mb-3">À propos de moi</h1>
         <p class="lead text-white-50 mb-0">
-            Quelques mots pour me présenter et partager ce qui me passionne.
+            Quelques mots pour présenter et partager ce qui me passionne.
         </p>
     </header>
 
-    {# Première section consacrée au basketball, avec photo à gauche sur grand écran. #}
     <section class="card more-section mb-4">
-        <div class="row g-0 align-items-stretch">
+        <div class="row g-0 align-items-center">
             <div class="col-lg-5 p-3 p-lg-4">
-                {# Remplace cet emplacement par une balise img quand ta photo sera prête. #}
-                <div class="more-photo-placeholder more-photo-portrait" role="img" aria-label="Emplacement pour une photo de présentation">
-                    <span>Photo de présentation</span>
+                <div class="more-photo-gallery">
+                    <img class="more-photo-image more-photo-featured" src="/images/Basketball_joueur.png" alt="Léon en train de jouer au basketball">
+                    <div class="more-photo-grid">
+                        <img class="more-photo-image" src="/images/Basketball_ref.png" alt="Léon en train d'arbitrer un match de basketball">
+                        <img class="more-photo-image" src="/images/Basketball_coach.png" alt="Léon en train d'entraîner une équipe de basketball">
+                    </div>
                 </div>
             </div>
             <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center">
                 <h2 class="h3 mb-3">Le basketball</h2>
+                <p>
+                    Depuis dix ans, le basketball occupe une place importante dans ma vie. Au fil des années, ce sport m'a permis de grandir et de développer des valeurs qui me tiennent aujourd'hui à cœur, telles que l'esprit d'équipe, le partage et le dépassement de soi.
+                </p>
+                <p>
+                    Mais ma passion pour le basketball ne s'est pas limitée à la pratique sur le terrain. J'ai également eu l'occasion de m'investir bénévolement dans différentes activités autour de ce sport. J'ai suivi une formation d'arbitre club, ce qui m'a permis d'arbitrer de nombreux matchs et d'apprendre l'importance du respect des règles, de l'impartialité et de la prise de décision.
+                </p>
                 <p class="mb-0">
-                    Présente ce que le basketball représente pour toi : ce que tu apprécies, ton expérience et les moments que tu as envie de raconter.
+                    Par la suite, j'ai également coaché une équipe de jeunes filles pendant près de deux ans. Cette expérience m'a permis de découvrir le plaisir de transmettre et de partager mes connaissances. J'ai pris beaucoup de plaisir à accompagner ces jeunes joueuses dans leur progression.
                 </p>
             </div>
         </div>
     </section>
 
-    {# Deuxième section consacrée aux jeux vidéo; l'ordre des colonnes s'inverse sur grand écran. #}
     <section class="card more-section mb-4">
-        <div class="row g-0 align-items-stretch">
+        <div class="row g-0 align-items-center">
             <div class="col-lg-5 p-3 p-lg-4 order-lg-2">
-                {# Remplace cet emplacement par une balise img quand ta photo sera prête. #}
-                <div class="more-photo-placeholder more-photo-hobby" role="img" aria-label="Emplacement pour une photo illustrant tes passions">
-                    <span>Photo de tes passions</span>
-                </div>
+                <img class="more-photo-image more-photo-image-natural" src="/images/Jeux_videos.jpg" alt="Léon jouant aux jeux vidéo">
             </div>
             <div class="col-lg-7 p-4 p-lg-5 d-flex flex-column justify-content-center order-lg-1">
                 <h2 class="h3 mb-3">Les jeux vidéo</h2>
+                <p>
+                    Je consacre aussi une partie de mon temps libre aux jeux vidéo. J'ai découvert
+                    cet univers assez jeune, en commençant sur différentes consoles Nintendo (Nintendo 3DS,
+                    Wii U et Switch). Avec le temps, j'ai eu envie de découvrir un catalogue de jeux plus
+                    vaste et de profiter de meilleures performances. Je me suis alors tourné vers le jeu sur PC.
+                </p>
                 <p class="mb-0">
-                    Parle des jeux ou des genres que tu apprécies, de ce qui t’attire dans cet univers et des expériences marquantes que tu aimerais partager.
+                    Cette transition m'a également donné l'occasion de m'intéresser davantage à l'informatique.
+                    J'ai ainsi acheté les différents composants de mon ordinateur, pièce par pièce, avant de 
+                    l'assembler et de le configurer moi-même. Depuis, je joue à de nombreux jeux sur PC,
+                    parmi lesquels mes préférés sont Valorant, Minecraft et Rocket League.
                 </p>
             </div>
         </div>

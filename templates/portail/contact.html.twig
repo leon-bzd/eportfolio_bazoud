@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Me contacter — Portfolio{% endblock %}
+
+{% block body %}
+    <header class="mb-5">
+        <p class="text-uppercase text-info fw-bold mb-2">Contact</p>
+        <h1 class="display-4 fw-bold mb-3">Me contacter</h1>
+    </header>
+
+    <section class="portfolio-panel" aria-labelledby="contact-details">
+        <h2 class="h4 mb-4" id="contact-details">Mes coordonnées</h2>
+        <ul class="list-unstyled mb-0">
+            <li class="mb-3">
+                <strong>E-mail :</strong>
+                <a class="link-info" href="mailto:leonbazoud@gmail.com">leonbazoud@gmail.com</a>
+            </li>
+            <li class="mb-3">
+                <strong>LinkedIn :</strong>
+                <a class="link-info" href="https://www.linkedin.com/in/l%C3%A9on-bazoud-434582456/" target="_blank" rel="noopener noreferrer">Mon profil LinkedIn</a>
+            </li>
+            <li>
+                <strong>GitHub :</strong>
+                <a class="link-info" href="https://github.com/leon-bzd" target="_blank" rel="noopener noreferrer">Mon profil GitHub</a>
+            </li>
+        </ul>
+    </section>
+{% endblock %}

@@ -56,7 +56,17 @@
         {# Footer gris semi-transparent, stylé dans app.css. #}
         <footer class="site-footer text-white text-center py-3 mt-5">
             <div class="container">
-                <small>&copy; {{ 'now'|date('Y') }} Léon Bazoud — Tous droits réservés.</small>
+                <small>
+                    <a class="text-white text-decoration-underline me-2" href="{{ path('app_contact') }}">Me contacter</a>
+                    &middot;
+                    &copy; {{ 'now'|date('Y') }} Léon Bazoud —
+                    <a class="text-white text-decoration-underline"
+                       href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr"
+                       target="_blank"
+                       rel="license noopener noreferrer">
+                        Licence CC BY-NC-SA 4.0
+                    </a>.
+                </small>
             </div>
         </footer>
 

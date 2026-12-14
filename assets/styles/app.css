@@ -15,7 +15,7 @@ body {
         url("/images/background.avif");
     background-size: cover;
     background-position: center top;
-    background-attachment: scroll;
+    background-attachment: fixed;
 }
 
 /* Donne au pied de page un fond gris foncé légèrement transparent. */
@@ -50,6 +50,14 @@ body {
     background-color: rgba(var(--bs-primary-rgb), 0.85);
 }
 
+/* Recadre la photo d'accueil pour remplir son cadre carré. */
+.home-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--bs-card-border-radius) var(--bs-card-border-radius) 0 0;
+}
+
 /* Met en évidence le téléchargement avec un accent doré et un contraste marqué. */
 .cv-download-button {
     margin-right: 1.25rem;
@@ -70,7 +78,7 @@ body {
     box-shadow: 0 0 0 0.25rem rgba(255, 209, 102, 0.4);
 }
 
-/* Structure les sections de la page À propos comme des panneaux alternés. */
+/* Harmonise les cartes de la page À propos avec le fond du site. */
 .more-section {
     overflow: hidden;
     color: #fff;
@@ -79,11 +87,10 @@ body {
     border-radius: 1rem;
 }
 
-/* Réserve des cadres adaptatifs à remplacer par les photos définitives. */
+/* Cadre temporaire pour les photos qui n'ont pas encore été ajoutées. */
 .more-photo-placeholder {
     display: flex;
-    min-height: 18rem;
-    height: 100%;
+    aspect-ratio: 4 / 3;
     align-items: center;
     justify-content: center;
     padding: 1.5rem;
@@ -95,18 +102,116 @@ body {
     text-align: center;
 }
 
-.more-photo-portrait {
-    background: linear-gradient(145deg, rgba(13, 110, 253, 0.38), rgba(13, 110, 253, 0.08));
+/* Affiche les photos de basketball dans une galerie responsive. */
+.more-photo-gallery {
+    display: grid;
+    gap: 0.75rem;
 }
 
-/* Donne au deuxième emplacement une nuance chaude pour varier le visuel. */
+/* Recadre uniformément les photos dans leurs cadres aux proportions fixes. */
+.more-photo-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 0.75rem;
+}
+
+/* Laisse la photo de jeux vidéo garder ses proportions naturelles. */
+.more-photo-image-natural {
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: initial;
+}
+
+.more-photo-featured {
+    aspect-ratio: 16 / 9;
+}
+
+.more-photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
 .more-photo-hobby {
-    background: linear-gradient(145deg, rgba(255, 209, 102, 0.32), rgba(255, 209, 102, 0.06));
+    background: linear-gradient(145deg, rgba(120, 80, 180, 0.38), rgba(120, 80, 180, 0.08));
 }
 
-/* Réduit la hauteur des cadres photo sur les petits écrans. */
-@media (max-width: 575.98px) {
-    .more-photo-placeholder {
-        min-height: 14rem;
-    }
+/* Style les cartes de compétences de la page d'index du portfolio. */
+.portfolio-card {
+    color: #fff;
+    background-color: rgba(33, 37, 41, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+}
+
+/* Regroupe les zones de preuve et d'analyse sur les fiches AC. */
+.portfolio-panel {
+    padding: clamp(1.25rem, 3vw, 2rem);
+    color: #fff;
+    background-color: rgba(33, 37, 41, 0.86);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 1rem;
+}
+
+.portfolio-ac-panel {
+    background-color: rgba(33, 37, 41, 0.78);
+}
+
+/* Distingue les champs descriptifs et leurs emplacements à compléter. */
+.portfolio-field {
+    height: 100%;
+}
+
+.portfolio-field h3 {
+    margin-bottom: 0.5rem;
+}
+
+.portfolio-fill-area {
+    min-height: 3rem;
+    padding: 0.75rem;
+    color: rgba(255, 255, 255, 0.95);
+    background-color: rgba(0, 0, 0, 0.18);
+    border: 1px dashed rgba(255, 255, 255, 0.35);
+    border-radius: 0.5rem;
+}
+
+/* Réserve un espace visible pour intégrer le justificatif principal. */
+.portfolio-proof-area {
+    min-height: 12rem;
+    padding: 1.5rem;
+    color: rgba(255, 255, 255, 0.95);
+    background-color: rgba(0, 0, 0, 0.18);
+    border: 2px dashed rgba(255, 255, 255, 0.4);
+    border-radius: 0.75rem;
+}
+
+.portfolio-proof-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1rem;
+}
+
+.portfolio-proof-figure {
+    margin: 0;
+}
+
+.portfolio-proof-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 28rem;
+    object-fit: contain;
+    background-color: rgba(0, 0, 0, 0.18);
+    border-radius: 0.5rem;
+}
+
+.portfolio-proof-figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.portfolio-analysis-area {
+    min-height: 16rem;
 }

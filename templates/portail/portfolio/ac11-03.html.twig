@@ -1,0 +1,93 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AC11.03 — Portfolio{% endblock %}
+
+{% block body %}
+    <nav aria-label="Fil d’Ariane" class="mb-4">
+        <a href="/portfolio" class="link-info text-decoration-none">← Retour au portfolio</a>
+    </nav>
+
+    <header class="mb-5">
+        <p class="text-uppercase text-info fw-bold mb-2">Administrer les réseaux et l'Internet</p>
+        <h1 class="display-5 fw-bold mb-2">AC11.03</h1>
+        <p class="lead text-white-50 mb-3">Configurer les fonctions de base du réseau local</p>
+        <p class="text-white-50 mb-0"><strong>Niveau :</strong> Assister l'administrateur du réseau</p>
+    </header>
+
+    <section class="portfolio-panel portfolio-ac-panel mb-5" aria-labelledby="ac-preuve">
+        <h2 class="h3 mb-2" id="ac-preuve">Preuve</h2>
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Ressource / SAE associée</h3>
+                    <div class="portfolio-fill-area">r101b</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Type de preuve</h3>
+                    <div class="portfolio-fill-area">Captures d'écran</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Titre / référence du document</h3>
+                    <div class="portfolio-fill-area">Configuration Packet Tracer</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Date de réalisation</h3>
+                    <div class="portfolio-fill-area">20/11/2026</div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-field mb-3">
+            <h3 class="h6">Contexte de réalisation</h3>
+            <div class="portfolio-fill-area">La ressource R1.01b avait pour but de nous enseigner les bases du réseau, comme l'adressage IP, les protocoles et sevices... Ce qui nous a amené a construire un reseau local virtuel sur cisco packet tracer</div>
+        </div>
+        <div class="portfolio-field mb-3">
+            <h3 class="h6">Description de la preuve</h3>
+            <div class="portfolio-fill-area">La simulation d'un réseau local nécessite d'avoir compris l'adressage IP, et les fonctions des différents services du réseau pour les mettre en place. Peandant une séance de TP sur CISCO Packet Tracer, j'ai configuré les adresses IP manuellement, effectué les test de connection avant d'ajouter et de configurer un serveur DNS et un serveur WEB.</div>
+        </div>
+        <div class="portfolio-proof-area mb-3">
+            <h3 class="h5">Document de preuve</h3>
+            <div class="portfolio-proof-gallery">
+                <figure class="portfolio-proof-figure">
+                    <img class="portfolio-proof-image" src="{{ asset("preuves/ac11-03/Capture d'écran 2026-12-10 001335.png") }}" alt="Schéma Packet Tracer du réseau local avec quatre postes, un commutateur, un serveur DNS et un serveur Web" loading="lazy">
+                    <figcaption>Schéma du réseau local réalisé dans Packet Tracer.</figcaption>
+                </figure>
+                <figure class="portfolio-proof-figure">
+                    <img class="portfolio-proof-image" src="{{ asset("preuves/ac11-03/Capture d'écran 2026-12-10 002636.png") }}" alt="Capture Packet Tracer montrant la configuration IP statique d'un poste et le résultat réussi d'un ping vers un autre poste" loading="lazy">
+                    <figcaption>Configuration d’une adresse IP et test de connectivité.</figcaption>
+                </figure>
+                <figure class="portfolio-proof-figure">
+                    <img class="portfolio-proof-image" src="{{ asset("preuves/ac11-03/Capture d'écran 2026-12-10 003025.png") }}" alt="Configuration du service DNS dans Packet Tracer avec des enregistrements A" loading="lazy">
+                    <figcaption>Configuration des enregistrements du serveur DNS.</figcaption>
+                </figure>
+            </div>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Auto-évaluation (1 = débutant, 4 = autonome)</h3>
+                    <div class="portfolio-fill-area">4 / 4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section aria-labelledby="ac-analyse">
+        <h2 class="h3 mb-3" id="ac-analyse">Analyse réflexive</h2>
+        <div class="portfolio-panel portfolio-ac-panel">
+            <div class="portfolio-fill-area portfolio-analysis-area">
+                <p class="mb-3">Lors d'un TP réseau, j'ai configuré les adresses IP manuellement, effectué les test de connection avant d'ajouter et de configurer un serveur DNS et un serveur WEB.</p>
+                <p class="mb-3">J'ai apprécié acquérir de nouvelles conaissances, pour les mettre en pratique en séances de TP, qui m'ont permis de manipuler et de m'appercevoir que ces nouvelles connaissances ont une application pratique, ce qui m'a procuré du plaisir.</p>
+                <p class="mb-3">Quelques difficultés au départ liées à la compréhension du cours, mais j'ai pu m'améliorer et réussir à réaliser tout ce qui était demandé lors des configurations sur CISCO Packet Tracer.</p>
+                <p class="mb-3">Malgré les difficultés rencontrées, j'ai fournit le travail personnel nécessaire pour les surmonter et les manipulation m'ont permis de remobiliser ces conaissances pour pleinement les comprendre et les appliquer.</p>
+                <p class="mb-0">Ce qui m'as fait défaut est le temps que j'ai pris à réaliser que je n'avais pas acquis correctement les savoirs nécessaire et égalementle manque de travail personnel fournit pour rattraper ce retard, qui n'est venu qu'au moment des manipulations, certainement grâce au plaisir qu'elles m'ont apporté.</p>
+                <p class="mt-3 mb-0">Pour progresser sur cet AC, je vais approfondir les connaissances liées au fonctionnement d’un réseau local, notamment l’adressage IP, les protocoles et le rôle des services DNS et Web. Je vais revoir le cours de R1.01b et faire des fiches de synthèse pour mieux comprendre ces notions.</p>
+            </div>
+        </div>
+    </section>
+{% endblock %}

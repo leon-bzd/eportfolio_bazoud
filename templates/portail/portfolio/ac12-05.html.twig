@@ -1,0 +1,85 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}AC12.05 — Portfolio{% endblock %}
+
+{% block body %}
+    <nav aria-label="Fil d’Ariane" class="mb-4">
+        <a href="/portfolio" class="link-info text-decoration-none">← Retour au portfolio</a>
+    </nav>
+
+    <header class="mb-5">
+        <p class="text-uppercase text-info fw-bold mb-2">Connecter les entreprises et les usagers</p>
+        <h1 class="display-5 fw-bold mb-2">AC12.05</h1>
+        <p class="lead text-white-50 mb-3">Communiquer avec un tiers (client, collaborateur...) et adapter son discours et sa langue à son interlocuteur</p>
+        <p class="text-white-50 mb-0"><strong>Niveau :</strong> Découvrir les transmissions et la ToIP</p>
+    </header>
+
+    <section class="portfolio-panel portfolio-ac-panel mb-5" aria-labelledby="ac-preuve">
+        <h2 class="h3 mb-2" id="ac-preuve">Preuve</h2>
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Ressource / SAE associée</h3>
+                    <div class="portfolio-fill-area">SAE103</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Type de preuve</h3>
+                    <div class="portfolio-fill-area">À compléter</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Titre / référence du document</h3>
+                    <div class="portfolio-fill-area">Devis Salle Réseaux</div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Date de réalisation</h3>
+                    <div class="portfolio-fill-area">28/11/2026</div>
+                </div>
+            </div>
+        </div>
+        <div class="portfolio-field mb-3">
+            <h3 class="h6">Contexte de réalisation</h3>
+            <div class="portfolio-fill-area">Pour la SAE 1.03 il a été demandé à mon binôme et moi de prévoir le remplacement de tout le matériel passif d'une salle réseau, et de le chiffrer dans un devis en utilisant le catalogue legrand.</div>
+        </div>
+        <div class="portfolio-field mb-3">
+            <h3 class="h6">Description de la preuve</h3>
+            <div class="portfolio-fill-area">La rédaction du devis nécessitait de justifier nos choix pour le "client" qui allait le lire et la soutenance orale de notre travail. Cela nous a permis d'apprendre à réflechir dans une relation entreprise/client.</div>
+        </div>
+        <div class="portfolio-proof-area mb-3">
+            <h3 class="h5">Document de preuve</h3>
+        </div>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Lien externe si le fichier est volumineux</h3>
+                    <div class="portfolio-fill-area"><a href="https://docs.google.com/spreadsheets/d/1CKTdScbyR_puLroQToHxldk_BXNEbC1NtPzDrqDh-Bo/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Ouvrir le devis</a></div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="portfolio-field">
+                    <h3 class="h6">Auto-évaluation (1 = débutant, 4 = autonome)</h3>
+                    <div class="portfolio-fill-area">2 / 4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section aria-labelledby="ac-analyse">
+        <h2 class="h3 mb-3" id="ac-analyse">Analyse réflexive</h2>
+        <div class="portfolio-panel portfolio-ac-panel">
+            <div class="portfolio-fill-area portfolio-analysis-area">
+                <p class="mb-3">Mon binôme et moi avons du prévoir le remplacement de tout le matériel passif d'une salle réseau, et de le chiffrer dans un devis.</p>
+                <p class="mb-3">J'ai trouvé intéressant d'apprendre à justifier mes choix et de rédiger un devis, sans pour autant apprécier cet aprentissage.</p>
+                <p class="mb-3">Il a été compliqué d'apprendre à chiffrer, notament la main d'oeuvre, les marges, et nous avons étés plutôt lent dans la réalisation de cette tâche. Cependant, nous avons réussi à justifier nos choix correctement.</p>
+                <p class="mb-3">Nous avons eu des difficultés à chiffrer les marges et la main d'oeuvre, mais nos choix ont étés justifiés comme attendu.</p>
+                <p class="mb-0">J'ai donc appris a rédiger un devis et à justifier mes choix auprès d'un client, à l'écrit comme à l'oral</p>
+                <p class="mt-3 mb-0">Pour le moment, je ne prévois pas d’action particulière pour progresser sur cet AC. Je trouve difficile de travailler cette compétence en dehors d’une situation concrète, car la communication avec un client dépend du contexte.</p>
+            </div>
+        </div>
+    </section>
+{% endblock %}
